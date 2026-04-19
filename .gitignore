@@ -1,0 +1,14 @@
+# Ignorar dependências do Magento
+/vendor/*
+
+# Ignorar pastas de cache, sessão e arquivos gerados
+/var/*
+/generated/*
+
+# Ignorar imagens e arquivos estáticos (CSS/JS) compilados
+
+/pub/media/*
+/pub/static/*
+
+# garante que a pasta do módulo seja rastreada
+!/app/code/Bootcamp/
